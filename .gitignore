@@ -1,0 +1,12 @@
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+
+# Never commit Google OAuth secrets or tokens (the app keeps them in ~/.config/gcal-tray/)
+credentials.json
+client_secret*.json
+token.json
+*.token
+settings.json
+.env
